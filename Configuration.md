@@ -36,7 +36,7 @@ Option Path | Environment | Flag | Default Value | Description
 `remote.tls.ca` | `REMOTE_TLS_CA` | `-remote-tls-ca` | | The CA to present to the remote server
 `remote.tls.cert` | `REMOTE_TLS_CERT` | `-remote-tls-cert` | | The client cert to present to the remote server
 `remote.tls.key` | `REMOTE_TLS_KEY` | `-remote-tls-key` | | The key to present to the remote server
-`remote.tls.sysroots` | `REMOTE_TLS_SYSROOTS` | `-remote-tls-sysroots` | `true` | Load the system's root CA list (does not work on Windows)
+`remote.tls.sysroots` | `REMOTE_TLS_SYSROOTS` | `-remote-tls-sysroots` | `true` | Load the system's root CA list
 `remote.tls.verify` | `REMOTE_TLS_VERIFY` | `-remote-tls-verify` | `true` | Verify the remote server's TLS cert
 `server.addr` | `SERVER_ADDR` | `-server-addr` | `:9898` | The local server listening address
 `server.tls.ca` | `SERVER_TLS_CA` | `-server-tls-ca` | | The local server's TLS CA

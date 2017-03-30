@@ -1,5 +1,4 @@
-#Configuration
-##Methods
+## Methods
 Configuration options can be defined via **environment variables**, **YAML files**, and **flags**. Config files for tlspxy _must_ begin with `#tlspxy`. Default options can always be omitted.
 
 The configuration for `tlspxy` is based on [github.com/olebedev/config](http://godoc.org/github.com/olebedev/config) and uses a path-based mechanism for defining settings. Paths are always expressed the same way for each config method, the general template resembling something like this:
@@ -25,7 +24,7 @@ Configuration is loaded in the following order. Later steps overwrite previous o
 3. Parse the environment
 4. Parse command line flags
 
-##Available Settings
+## Available Settings
 
 Option Path | Environment | Flag | Default Value | Description
 --- | --- | --- | --- | ---

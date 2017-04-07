@@ -32,6 +32,7 @@ Option Path | Environment | Flag | Default Value | Description
 `log.destination` | `LOG_DESTINATION` | `-log-destination` | `stdout` | Where to send log output. Options are `stdout` or `syslog://your-syslog-server` (ex: `syslog://localhost:514`)
 `log.level` | `LOG_LEVEL` | `-log-level` | `info` | The log-level to use. Options are `debug`, `info`, `warning`, or `error`.
 `remote.addr` | `REMOTE_ADDR` | `-remote-addr` | | Remote server address
+`remote.tls.enable` | `REMOTE_TLS_ENABLE` | `-remote-tls-enable` | `true` | Connect to the remote server using TLS
 `remote.tls.ca` | `REMOTE_TLS_CA` | `-remote-tls-ca` | | The CA to present to the remote server
 `remote.tls.cert` | `REMOTE_TLS_CERT` | `-remote-tls-cert` | | The client cert to present to the remote server
 `remote.tls.key` | `REMOTE_TLS_KEY` | `-remote-tls-key` | | The key to present to the remote server
